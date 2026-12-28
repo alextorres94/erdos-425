@@ -1,0 +1,5 @@
+tools/
+work/
+__pycache__/
+*.drat
+*.cnf
