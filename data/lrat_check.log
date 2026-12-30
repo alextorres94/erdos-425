@@ -1,0 +1,2 @@
+# LRAT for the hardest cube (code/make_lrat.sh). 30 Dec 2026.
+N110_K50_0.cnf cnf_sha256=f528b3e8ec955ae3 (matches data/cube_cert.log) drat-trim -L: s VERIFIED (176 s); lrat-check: c VERIFIED (21 s); lrat_sha256=dea55fe2027cc160 lrat_MB=2101
